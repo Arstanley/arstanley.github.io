@@ -1,0 +1,122 @@
+[
+  {
+    "date": "2026-09",
+    "html": "New preprints: <a href=\"https://arxiv.org/abs/2610.00737\">Personalized Image Generation with Reasoning and Reflection</a>, <a href=\"https://arxiv.org/abs/2609.38593\">Prompt2Skill: Unsupervised Skill Optimization From Natural Language Instructions</a> (<a href=\"https://github.com/Arstanley/Prompt2Skill\">code</a>), <a href=\"https://arxiv.org/abs/2609.34381\">Joint and Cross-Modal Video-Audio Generation and Editing: A Unified Formulation and Design Taxonomy</a>."
+  },
+  {
+    "date": "2026-09",
+    "html": "Our survey <a href=\"https://doi.org/10.1145/3837074\">Towards Trustworthy Retrieval Augmented Generation for Large Language Models: A Survey</a> is now published online in <strong>ACM Computing Surveys (CSUR)</strong>! <a href=\"https://github.com/Arstanley/Awesome-Trustworthy-RAG\">Explore the companion resources</a>."
+  },
+  {
+    "date": "2026-08",
+    "html": "<a href=\"https://arxiv.org/abs/2608.14881\">Personalized Auto-Research: Towards a True AI Co-Scientist</a> appears at the <strong>ACM AI Leadership Summit 2026</strong>."
+  },
+  {
+    "date": "2026-08",
+    "html": "New preprint: <a href=\"https://arxiv.org/abs/2608.16097\">Unifying Graph Neural Networks Through a Common Layer Equation</a>."
+  },
+  {
+    "date": "2026-08",
+    "html": "<a href=\"https://doi.org/10.1145/3770854.3780311\">SaVe-TAG: LLM-based Interpolation for Long-Tailed Text-Attributed Graphs</a> is published at <strong>KDD 2026</strong>."
+  },
+  {
+    "date": "2026-07",
+    "html": "I attended <a href=\"https://2026.aclweb.org/\">ACL 2026</a> in <strong>San Diego</strong> in July! Our paper <a href=\"https://aclanthology.org/2026.findings-acl.2111/\">Risk-Controlled Event-Driven Cascading Updates for Knowledge Graph Consistency Restoration</a> is published in Findings of ACL 2026."
+  },
+  {
+    "date": "2026-07",
+    "html": "Our survey <a href=\"https://doi.org/10.1145/3837074\">Towards Trustworthy Retrieval Augmented Generation for Large Language Models: A Survey</a> was accepted by <strong>ACM Computing Surveys (CSUR)</strong>!"
+  },
+  {
+    "date": "2026-04",
+    "html": "New preprint: <a href=\"https://arxiv.org/abs/2604.24996\">Sparse Personalized Text Generation with Multi-Trajectory Reasoning</a>."
+  },
+  {
+    "date": "2026-04",
+    "html": "Our paper <a href=\"https://aclanthology.org/2026.findings-acl.2111/\">Risk-Controlled Event-Driven Cascading Updates for Knowledge Graph Consistency Restoration</a> was accepted to <strong>Findings of ACL 2026</strong>!"
+  },
+  {
+    "date": "2026-03",
+    "html": "Our papers <a href=\"https://aclanthology.org/2026.eacl-long.200/\">A Survey on LLM-based Conversational User Simulation</a> and <a href=\"https://aclanthology.org/2026.findings-eacl.145/\">Ensemble Privacy Defense for Knowledge-Intensive LLMs against Membership Inference Attacks</a> are published at <strong>EACL 2026</strong> (main conference and Findings, respectively)."
+  },
+  {
+    "date": "2026-02",
+    "html": "New preprints: <a href=\"https://arxiv.org/abs/2602.13028\">Human-Aligned MLLM Judges for Fine-Grained Image Editing Evaluation: A Benchmark, Framework, and Analysis</a> and <a href=\"https://arxiv.org/abs/2602.21219\">Reasoning-Based Personalized Generation for Users with Sparse Data</a>."
+  },
+  {
+    "date": "2026",
+    "html": "New survey preprint: <a href=\"https://hal.science/hal-05555227\">Figure Captioning with Large Generative Models: A Survey</a>."
+  },
+  {
+    "date": "2025-11",
+    "html": "Our paper <a href=\"https://arxiv.org/abs/2410.16882\">SaVe-TAG</a> was accepted to <strong>KDD 2026</strong>!"
+  },
+  {
+    "date": "2025-08",
+    "html": "New preprints: <a href=\"https://arxiv.org/abs/2508.01128\">Towards Bridging Review Sparsity in Recommendation with Textual Edge Graph Representation</a> and <a href=\"https://hal.science/hal-05217179/\">our survey on conversational user simulation</a>."
+  },
+  {
+    "date": "2025-05",
+    "html": "Preprint <a href=\"https://arxiv.org/pdf/2505.14106\">A Personalized Conversational Benchmark: Towards Simulating Personalized Conversations</a> is available on arxiv!"
+  },
+  {
+    "date": "2025-05",
+    "html": "I joined Adobe in San Jose as a Research Scientist Intern working on LLM reasoning and personalization!"
+  },
+  {
+    "date": "2025-02",
+    "html": "Presented our paper Towards Trustworthy Knowledge Graph Reasoning: An Uncertainty Aware Perspective at the AAAI 2025!"
+  },
+  {
+    "date": "2025-02",
+    "html": "Our latest survey <a href=\"https://arxiv.org/abs/2502.06872\">Towards Trustworthy Retrieval Augmented Generation for Large Language Models: A Survey</a> is available on arxiv! Don't forget to check out the <a href=\"https://github.com/Arstanley/Awesome-Trustworthy-RAG\">GitHub</a> repository for additional resource!"
+  },
+  {
+    "date": "2024-12",
+    "html": "Our paper Towards Trustworthy Knowledge Graph Reasoning: An Uncertainty Aware Perspective is accepted by the AAAI 2025 (acceptance 23.4%)!"
+  },
+  {
+    "date": "2024-10",
+    "html": "We presented our <a href=\"https://nds-vu.github.io/tutorials/cikm24/\">tutorial</a> on Data Quality-Aware Graph Machine Learning at CIKM2024."
+  },
+  {
+    "date": "2024-09",
+    "html": "Preprint <a href=\"https://arxiv.org/abs/2410.16882\">Large Language Model-based Augmentation for Imbalanced Node Classification on Text-Attributed Graphs</a> is available on arxiv!"
+  },
+  {
+    "date": "2024-09",
+    "html": "Preprint <a href=\"https://arxiv.org/abs/2410.08985\">Towards Trustworthy Knowledge Graph Reasoning: An Uncertainty Aware Perspective</a> available."
+  },
+  {
+    "date": "2024-07",
+    "html": "Our paper <a href=\"https://dl.acm.org/doi/10.1145/3627673.3680266\">Reliable Knowledge Graph Reasoning with Uncertainty Quantification</a> is accepted by the Ph.D symposium at CIKM 2024 (acceptance rate 25%)! See you in Boise!"
+  },
+  {
+    "date": "2024-07",
+    "html": "Our paper Augmenting Textual Generation via Topology Aware Retrieval is accepted by CIKM 2024 full research paper (acceptance rate 23%)!"
+  },
+  {
+    "date": "2024-05",
+    "html": "Our paper Augmenting Textual Generation via Topology Aware Retrieval is available on arxiv. <a href=\"https://arxiv.org/pdf/2405.17602\">Preprint</a>."
+  },
+  {
+    "date": "2022-08",
+    "html": "Athena's Parameterized Query API support is GA! Learn more about the project <a href=\"https://aws.amazon.com/about-aws/whats-new/2022/07/amazon-athena-enhances-console-api-parameterized-queries/\">here</a>"
+  },
+  {
+    "date": "2021-10",
+    "html": "I joined Amazon Web Services as a Software Development Engineer!"
+  },
+  {
+    "date": "2021-08",
+    "html": "One paper was accepted by the ACM International Conference on Information and Knowledge Management (CIKM&rsquo;21)!"
+  },
+  {
+    "date": "2020-12",
+    "html": "I am selected for <b></b>honorable mention for the Computing Research Association's (CRA) Outstanding Undergraduate Researcher Award<b></b> for 2021!"
+  },
+  {
+    "date": "2020-08",
+    "html": "One paper was accepted by the Second International Workshop on Deep Learning on Graphs: Methods and Applications (DLG-KDD&rsquo;20)!"
+  }
+]
