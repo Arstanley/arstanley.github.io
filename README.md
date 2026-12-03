@@ -6,6 +6,7 @@ A responsive static academic website hosted on GitHub Pages. No package install 
 
 - `data/publications.json`: publication titles, ordered author lists, year, type, venue, paper URL, optional resource links and verification sources.
 - `data/news.json`: news entries with month (`YYYY-MM`) or year (`YYYY`) and HTML text. Use a year alone when the month is unverified.
+- `data/research_interests.json`: research areas and subtopics, with representative paper IDs from `data/publications.json` and concise link labels. Paper URLs and accessible link descriptions are generated from the publication records.
 - `templates/home.html`: biography and homepage structure.
 - `templates/layout.html`: shared metadata, navigation, and footer.
 - `css/site.css`: responsive styling.

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "trustworthy-ai",
+    "title": "Trustworthy AI and Knowledge Reasoning",
+    "topics": [
+      {
+        "title": "Trustworthy Retrieval-Augmented Generation",
+        "papers": [{"id": "trustworthy-rag", "label": "CSUR 2026"}]
+      },
+      {
+        "title": "Uncertainty-Aware Knowledge Graph Reasoning and Consistency",
+        "papers": [
+          {"id": "cascading-updates", "label": "ACL 2026"},
+          {"id": "legacy-17", "label": "AAAI 2025"},
+          {"id": "reliable-kg", "label": "CIKM 2024 PhD Symposium"}
+        ]
+      },
+      {
+        "title": "Privacy Defense for Knowledge-Intensive Language Models",
+        "papers": [{"id": "epd", "label": "EACL 2026"}]
+      }
+    ]
+  },
+  {
+    "id": "personalized-agentic-ai",
+    "title": "Personalized and Agentic AI",
+    "topics": [
+      {
+        "title": "Personalized Text Generation with Sparse User Histories",
+        "papers": [
+          {"id": "grasper", "label": "GraSPer"},
+          {"id": "pat", "label": "PAT"}
+        ]
+      },
+      {
+        "title": "Personalized Image Generation and Human-Aligned Evaluation",
+        "papers": [
+          {"id": "pearl", "label": "PEARL"},
+          {"id": "image-judges", "label": "MLLM Judge"}
+        ]
+      },
+      {
+        "title": "Skill Optimization and Personalized AI Co-Scientists",
+        "papers": [
+          {"id": "prompt2skill", "label": "Prompt2Skill"},
+          {"id": "auto-research", "label": "ACM AI Leadership Summit 2026"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "graphs-simulation",
+    "title": "Graph Machine Learning and User Simulation",
+    "topics": [
+      {
+        "title": "Learning on Text-Attributed Graphs and GNN Architectures",
+        "papers": [
+          {"id": "save-tag", "label": "KDD 2026"},
+          {"id": "unifying-gnn", "label": "GNN"}
+        ]
+      },
+      {
+        "title": "Graph-Based Retrieval and Recommendation",
+        "papers": [
+          {"id": "legacy-18", "label": "CIKM 2024"},
+          {"id": "twister", "label": "TWISTER"}
+        ]
+      },
+      {
+        "title": "Conversational User Simulation and Personalization Benchmarks",
+        "papers": [
+          {"id": "simulation", "label": "EACL 2026"},
+          {"id": "legacy-15", "label": "PersonaConvBench"}
+        ]
+      }
+    ]
+  }
+]

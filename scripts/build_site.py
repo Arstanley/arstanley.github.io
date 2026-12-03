@@ -5,12 +5,49 @@ from datetime import datetime
 from html import escape
 from pathlib import Path
 from string import Template
+from textwrap import indent
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
 PUBLICATIONS = json.loads((DATA / 'publications.json').read_text())
 NEWS = sorted(json.loads((DATA / 'news.json').read_text()), key=lambda n: n['date'], reverse=True)
 SCHOLAR = 'https://scholar.google.com/citations?user=iAFaIbQAAAAJ&hl=en'
+
+
+def research_interests():
+    groups = json.loads((DATA / 'research_interests.json').read_text())
+    papers = {p['id']: p for p in PUBLICATIONS}
+    sections = []
+    for group in groups:
+        topics = []
+        for topic in group['topics']:
+            links = []
+            for reference in topic['papers']:
+                paper = papers[reference['id']]
+                label = reference['label']
+                description = f"{label}: {paper['title']}"
+                links.append(
+                    f'<a href="{escape(paper["url"], quote=True)}" '
+                    f'title="{escape(paper["title"], quote=True)}" '
+                    f'aria-label="{escape(description, quote=True)}">'
+                    f'<span>{escape(label)}</span><span aria-hidden="true">↗</span></a>'
+                )
+            paper_links = indent('\n'.join(links), '        ')
+            topics.append(
+                '    <li>\n'
+                f'      <p class="interest-topic-title">{escape(topic["title"])}</p>\n'
+                f'      <div class="interest-papers">\n{paper_links}\n      </div>\n'
+                '    </li>'
+            )
+        heading_id = escape(group['id'], quote=True)
+        topic_rows = '\n'.join(topics)
+        sections.append(
+            f'<section class="interest-group" aria-labelledby="{heading_id}">\n'
+            f'  <h3 id="{heading_id}">{escape(group["title"])}</h3>\n'
+            f'  <ul class="interest-topics" role="list">\n{topic_rows}\n  </ul>\n'
+            f'</section>'
+        )
+    return '\n'.join(sections)
 
 
 def anchor(url, text, css=''):
@@ -55,7 +92,12 @@ def page(name, title, description, body):
 
 def main():
     selected = ''.join(publication(next(p for p in PUBLICATIONS if p['id'] == id)) for id in ['pearl', 'prompt2skill', 'trustworthy-rag', 'cascading-updates', 'grasper'])
-    home = Template((ROOT / 'templates' / 'home.html').read_text()).substitute(selected=selected, news=timeline(NEWS[:6]), scholar=escape(SCHOLAR, quote=True))
+    home = Template((ROOT / 'templates' / 'home.html').read_text()).substitute(
+        selected=selected,
+        interests=indent(research_interests(), '    '),
+        news=timeline(NEWS[:6]),
+        scholar=escape(SCHOLAR, quote=True),
+    )
     page('index.html', 'Bo Ni · Vanderbilt University', 'Bo Ni is a PhD candidate at Vanderbilt University researching trustworthy AI, personalized generation, and graph machine learning.', home)
     ordered = sorted(PUBLICATIONS, key=lambda p: p.get('date', str(p['year'])), reverse=True)
     sections = []
