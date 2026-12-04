@@ -1,6 +1,6 @@
 # Bo Ni’s personal website
 
-A responsive static academic website hosted on GitHub Pages. No package install or framework is required. Pages include all content before JavaScript runs; JavaScript only enhances publication filtering.
+A responsive static academic website hosted on GitHub Pages. No package install or framework is required. Pages include all content before JavaScript runs; JavaScript enhances publication filtering and the expandable research and biography paragraphs.
 
 ## Edit and build
 
@@ -8,6 +8,7 @@ A responsive static academic website hosted on GitHub Pages. No package install 
 - `data/news.json`: news entries with month (`YYYY-MM`) or year (`YYYY`) and HTML text. Use a year alone when the month is unverified.
 - `data/research_interests.json`: research areas and subtopics, with representative paper IDs from `data/publications.json` and concise link labels. Paper URLs and accessible link descriptions are generated from the publication records.
 - `templates/home.html`: biography and homepage structure.
+- `templates/headshot.html`: dedicated headshot page; the photo is stored in `images/bo-ni-headshot.jpeg`.
 - `templates/layout.html`: shared metadata, navigation, and footer.
 - `css/site.css`: responsive styling.
 

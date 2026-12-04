@@ -21,7 +21,8 @@
     "type": "Preprint",
     "venue": "arXiv:2610.00737",
     "url": "https://arxiv.org/abs/2610.00737",
-    "date": "2026-09-30"
+    "date": "2026-09-30",
+    "label": "PEARL"
   },
   {
     "id": "prompt2skill",
@@ -40,7 +41,8 @@
     "date": "2026-09-29",
     "links": {
       "Code": "https://github.com/Arstanley/Prompt2Skill"
-    }
+    },
+    "label": "Prompt2Skill"
   },
   {
     "id": "video-audio",
@@ -111,7 +113,8 @@
       "Preprint": "https://arxiv.org/abs/2502.06872",
       "Resources": "https://github.com/Arstanley/Awesome-Trustworthy-RAG"
     },
-    "summary": "A roadmap for reliable, safe, private, fair, explainable, and accountable retrieval-augmented generation."
+    "summary": "A roadmap for reliable, safe, private, fair, explainable, and accountable retrieval-augmented generation.",
+    "label": "CSUR"
   },
   {
     "id": "auto-research",
@@ -154,7 +157,8 @@
     "type": "Preprint",
     "venue": "arXiv:2608.16097",
     "url": "https://arxiv.org/abs/2608.16097",
-    "date": "2026-08-17"
+    "date": "2026-08-17",
+    "label": "GNN"
   },
   {
     "id": "save-tag",
@@ -218,7 +222,8 @@
     "type": "Preprint",
     "venue": "arXiv:2604.24996",
     "url": "https://arxiv.org/abs/2604.24996",
-    "date": "2026-04-27"
+    "date": "2026-04-27",
+    "label": "PAT"
   },
   {
     "id": "simulation",
@@ -362,7 +367,8 @@
     "type": "Preprint",
     "venue": "arXiv:2602.13028",
     "url": "https://arxiv.org/abs/2602.13028",
-    "date": "2026-02-13"
+    "date": "2026-02-13",
+    "label": "MLLM Judge"
   },
   {
     "id": "grasper",
@@ -391,7 +397,8 @@
     "venue": "arXiv:2602.21219",
     "url": "https://arxiv.org/abs/2602.21219",
     "date": "2026-01-31",
-    "summary": "Graph-based reasoning to personalize language generation when user histories are sparse."
+    "summary": "Graph-based reasoning to personalize language generation when user histories are sparse.",
+    "label": "GraSPer"
   },
   {
     "id": "twister",
@@ -410,7 +417,8 @@
     "type": "Preprint",
     "venue": "arXiv:2508.01128",
     "url": "https://arxiv.org/abs/2508.01128",
-    "date": "2025-08-02"
+    "date": "2025-08-02",
+    "label": "TWISTER"
   },
   {
     "id": "legacy-15",
@@ -445,7 +453,8 @@
     "type": "Preprint",
     "venue": "arXiv:2505.14106",
     "url": "https://arxiv.org/abs/2505.14106",
-    "date": "2025"
+    "date": "2025",
+    "label": "PersonaConvBench"
   },
   {
     "id": "legacy-16",
