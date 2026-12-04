@@ -2,6 +2,7 @@
 """Build the static website using only the Python standard library."""
 import json
 from datetime import datetime
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 from string import Template
@@ -12,6 +13,11 @@ DATA = ROOT / 'data'
 PUBLICATIONS = json.loads((DATA / 'publications.json').read_text())
 NEWS = sorted(json.loads((DATA / 'news.json').read_text()), key=lambda n: n['date'], reverse=True)
 SCHOLAR = 'https://scholar.google.com/citations?user=iAFaIbQAAAAJ&hl=en'
+
+
+def asset_url(path):
+    version = sha256((ROOT / path).read_bytes()).hexdigest()[:12]
+    return f'{path}?v={version}'
 
 
 def research_interests():
@@ -87,7 +93,7 @@ def timeline(entries):
 def page(name, title, description, body):
     nav = ''.join(anchor(file, label, 'active' if file == name else '').replace('class="active"', 'class="active" aria-current="page"') for file, label in [('index.html', 'Home'), ('publications.html', 'Publications'), ('news.html', 'News'), ('headshot.html', 'Headshot')])
     template = Template((ROOT / 'templates' / 'layout.html').read_text())
-    output = template.substitute(title=escape(title), description=escape(description, quote=True), nav=nav, body=body, scholar=escape(SCHOLAR, quote=True))
+    output = template.substitute(title=escape(title), description=escape(description, quote=True), nav=nav, body=body, scholar=escape(SCHOLAR, quote=True), stylesheet=escape(asset_url('css/site.css'), quote=True))
     (ROOT / name).write_text(output)
 
 
@@ -98,6 +104,7 @@ def main():
         interests=indent(research_interests(), '    '),
         news=timeline(NEWS[:6]),
         scholar=escape(SCHOLAR, quote=True),
+        telescopic_script=escape(asset_url('js/telescopic.js'), quote=True),
     )
     page('index.html', 'Bo Ni · Vanderbilt University', 'Bo Ni is a PhD candidate at Vanderbilt University researching trustworthy AI, personalized generation, and graph machine learning.', home)
     ordered = sorted(PUBLICATIONS, key=lambda p: p.get('date', str(p['year'])), reverse=True)
@@ -112,7 +119,7 @@ def main():
     <label>Year<select id="paper-year"><option value="all">All years</option>{years}</select></label><button id="reset-filters" type="button">Reset</button></div>
     <p id="paper-count" class="results-count" role="status" aria-live="polite">{len(PUBLICATIONS)} publications</p>
     <div id="publication-list">{''.join(sections)}</div><p id="no-results" hidden>No publications match your search. Try another title, author, or venue.</p>
-    <script src="js/publications.js" defer></script>'''
+    <script src="{escape(asset_url('js/publications.js'), quote=True)}" defer></script>'''
     page('publications.html', 'Publications · Bo Ni', 'Publications and preprints by Bo Ni, with paper links and research resources.', pubs)
     sections = []
     for year in sorted({n['date'][:4] for n in NEWS}, reverse=True):
